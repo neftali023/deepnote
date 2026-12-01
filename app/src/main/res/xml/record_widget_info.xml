@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget de DeepNote (1x1): botón de micrófono para grabar con un toque.
+     No se actualiza solo (updatePeriodMillis = 0): solo reacciona al toque. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="72dp"
+    android:minHeight="72dp"
+    android:targetCellWidth="1"
+    android:targetCellHeight="1"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget_record"
+    android:previewLayout="@layout/widget_record"
+    android:widgetCategory="home_screen"
+    android:description="@string/widget_description" />
